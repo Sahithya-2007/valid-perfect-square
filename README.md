@@ -1,0 +1,2 @@
+# valid-perfect-square
+class Solution(object):     def isPerfectSquare(self, num):          if num &lt; 2:             return True          left, right = 1, num // 2     while left &lt;= right:     mid = (left + right) // 2    square = mid * mid    if square == num:     return True     elif square &lt; num:        left = mid + 1        else:      right = mid - 1      return False
